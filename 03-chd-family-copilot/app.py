@@ -25,7 +25,8 @@ if st.button('Run demonstration', disabled=not bool(os.getenv('OPENAI_API_KEY'))
         with st.spinner('Running agents and evidence verification…'):
             result = chief_agent(scenarios[choice], return_details=True, verification_mode='always')
         st.session_state.result = (choice, result)
-    except Exception:
+       except Exception as e:
+        print("CHD Copilot error:", type(e).__name__, flush=True)
         st.error('The demonstration could not complete. Please contact the application owner.')
 if not os.getenv('OPENAI_API_KEY'):
     st.info('The owner must configure the API key before the live demonstration can run.')
