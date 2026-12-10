@@ -1,6 +1,6 @@
 # Statistical Research Portfolio
 
-Biostatistician with 12+ years in pediatric health research. This portfolio covers design-based survey analysis, clinical registry analysis, and evaluation-focused AI.
+Biostatistician with 12+ years in healthcare research. This portfolio covers design-based survey analysis, clinical registry analysis, and evaluation-focused AI.
 
 | Project | Focus | Tools |
 |---|---|---|
