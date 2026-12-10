@@ -1,8 +1,38 @@
+
 # CHD Family Copilot
 
-A research prototype of a multi-agent conversational assistant for families of children with congenital heart disease. The design emphasis is **safety and governance**: deterministic triage, evidence grounding, verification of claims against retrieved sources, and an audit record for every response.
+[![Try Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://chd-family-copilot.streamlit.app)
 
-> Research prototype. Not a medical device. It does not diagnose, prescribe, give sports clearance, or decide on surgery.
+**[Launch Interactive Demo](https://chd-family-copilot.streamlit.app)**
+
+An evidence-grounded, multi-agent conversational AI research prototype for families of children with congenital heart disease (CHD), designed with an emphasis on responsible AI, patient safety, transparency, and governance.
+
+## Key Capabilities
+
+- Dynamic multi-agent orchestration
+- Deterministic safety triage
+- Context-aware conversational assistance
+- PubMed evidence retrieval
+- Evidence-based claim verification
+- Explainable AI and governance
+- Response-level audit records
+
+## Interactive Demonstration
+
+Explore fictional caregiver scenarios and observe how specialized AI agents collaborate to generate educational responses, retrieve scientific evidence, assess safety, and support transparent AI governance.
+
+## Technology Stack
+
+- Python
+- Streamlit
+- LiteLLM
+- OpenAI GPT-4.1-mini
+- Biopython and PubMed
+
+## Responsible AI and Safety
+
+> Research prototype. Not clinically validated. Not a medical device. It does not diagnose, prescribe, give sports clearance, or decide on surgery. Do not enter real patient information.
+
 
 ## Architecture
 
